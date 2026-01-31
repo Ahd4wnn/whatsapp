@@ -1,0 +1,14 @@
+{
+  "webhooks": [
+    {
+      "url": "https://whatsapp-zy47.onrender.com/webhook",
+      "events": [
+        {
+          "type": "groups",
+          "method": "patch"
+        }
+      ],
+      "mode": "body"
+    }
+  ]
+}
